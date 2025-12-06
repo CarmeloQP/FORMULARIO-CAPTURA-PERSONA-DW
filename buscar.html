@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Persona</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Búsqueda de Personas</h2>
+        <form id="buscarForm">
+            <label for="parametro">Parámetro de búsqueda:</label>
+            <input type="text" id="parametro" required placeholder="Ingrese el valor a buscar"><br>
+
+            <label for="campo">Seleccione el campo:</label>
+            <select id="campo" required>
+                <option value="identificacion">Identificación</option>
+                <option value="nombres">Nombres</option>
+                <option value="apellidos">Apellidos</option>
+                <option value="email">Email</option>
+            </select><br>
+
+            <button type="submit">Buscar</button>
+        </form>
+
+        <h3>Resultados de Búsqueda</h3>
+        <table id="resultadosTabla">
+            <thead>
+                <tr>
+                    <th>Identificación</th>
+                    <th>Nombres</th>
+                    <th>Apellidos</th>
+                    <th>Email</th>
+                    <th>Tipo</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+        
+        <p><a href="listado.html">Volver a Listado</a></p>
+    </div>
+
+    <script src="logica.js"></script>
+</body>
+</html>
